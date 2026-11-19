@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .bg { fill: #15171c; } .t { fill: #f5f3ee; } .a { fill: #f08a5d; }
+    @media (prefers-color-scheme: dark) { .bg { fill: #ece8e1; } .t { fill: #15171c; } .a { fill: #b23f14; } }
+  </style>
+  <circle class="bg" cx="32" cy="32" r="32"/>
+  <text class="t" x="31" y="41" font-family="Georgia, 'Times New Roman', serif" font-size="25" text-anchor="middle" letter-spacing="0.5">DU</text>
+  <circle class="a" cx="49" cy="17" r="4"/>
+</svg>
