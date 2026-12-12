@@ -1,3 +1,4 @@
-# David Ugbolue's website
+# Backup copy of David Ugbolue's website
 
-Automatically generated from the site's source. Please don't edit files here; changes are overwritten on the next publish.
+Automatically generated. Main site: https://davidugbolue.pages.dev
+Please don't edit files here; changes are overwritten on the next publish.
